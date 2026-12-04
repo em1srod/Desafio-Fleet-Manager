@@ -104,12 +104,7 @@ Os cenários de teste abaixo representam a cobertura total do sistema **Fleet Ma
 - CT-016 — Cancelar pagamento mantém veículo disponível  
 - CT-017 — KPIs atualizam após novo aluguel  
 - CT-018 — Confirmar pagamento exige confirmação do meio  
-- CT-019 — Devolver/Cancelar aluguel deve existir  
-- CT-020 — Aplicar cupom subtrai R$ 50 do subtotal  
-- CT-021 — Subtotal < 50 ⇒ aluguel grátis (R$ 0)  
-- CT-022 — Veículo não deve ficar “Alugado” antes do pagamento  
-- CT-023 — Cancelar pagamento mantém veículo disponível  
-- CT-024 — Devolver/Cancelar aluguel deve existir  
+- CT-019 — Devolver/Cancelar aluguel deve existir 
 
 ---
 
@@ -149,7 +144,7 @@ Os cenários de teste abaixo representam a cobertura total do sistema **Fleet Ma
 
 **👩🏻‍💻 Emilly Rodrigues**  
 📧 [emillycarolinearruda@gmail.com](mailto:emillycarolinearruda@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/emilly-rodrigues-qa/)  
+🔗 [LinkedIn](https://www.linkedin.com/in/emilly-rodrigues-ti/)  
 💻 [GitHub](https://github.com/em1srod)
 
 > _“A qualidade não é um ato, é um hábito.”_ – Aristóteles
